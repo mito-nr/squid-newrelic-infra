@@ -1,0 +1,12 @@
+# New Relic ライセンスキー
+license_key: NEWRELIC_LICENSE_KEY
+
+# Squidプロキシ経由でNew Relicにデータ送信
+proxy: http://SQUID_IP:3128
+
+# ログ設定
+log_file: /var/log/newrelic-infra/newrelic-infra.log
+log_level: trace1
+
+# ホスト表示名
+display_name: newrelic-agent-server

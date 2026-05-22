@@ -1,0 +1,6 @@
+aws_region           = "ap-northeast-1"
+project_name         = "squid-newrelic"
+instance_type        = "t3.micro"
+key_pair_name        = ""           # SSHキーペア名 (SSM使用の場合は空のまま)
+allowed_ssh_cidr     = "0.0.0.0/0"
+newrelic_license_key = "YOUR_NEW_RELIC_LICENSE_KEY"
